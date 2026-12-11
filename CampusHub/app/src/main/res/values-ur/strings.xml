@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="login_title">خوش آمدید</string>
+    <string name="btn_login">لاگ ان</string>
+    <string name="btn_register">رجسٹر</string>
+    <string name="btn_forgot">پاس ورڈ بھول گئے؟</string>
+    <string name="dashboard_title">ڈیش بورڈ</string>
+    <string name="card_courses">کورسز</string>
+    <string name="card_students">طلبہ</string>
+    <string name="card_profile">پروفائل</string>
+    <string name="btn_logout">لاگ آؤٹ</string>
+    <string name="tab_courses">کورسز</string>
+    <string name="tab_students">طلبہ</string>
+</resources>

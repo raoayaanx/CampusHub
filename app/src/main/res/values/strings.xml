@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CampusHub</string>
+    <string name="splash_tagline">Learn. Manage. Grow.</string>
+
+    <!-- Login -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue (demo: demo@campus.com / 123456)</string>
+    <string name="hint_identifier">Email or username</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_forgot">Forgot Password?</string>
+
+    <!-- Register -->
+    <string name="register_title">Create Account</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="btn_back_login">Already have an account? Login</string>
+
+    <!-- Forgot / Reset -->
+    <string name="forgot_title">Forgot Password</string>
+    <string name="forgot_desc">Enter your registered email and we will send you a recovery link.</string>
+    <string name="btn_send_recovery">Send Recovery Link</string>
+    <string name="reset_title">Reset Password</string>
+    <string name="hint_new_password">New password</string>
+    <string name="btn_reset">Reset Password</string>
+
+    <!-- Dashboard / Profile -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="welcome_user">Welcome, %1$s!</string>
+    <string name="card_courses">Courses</string>
+    <string name="card_students">Students</string>
+    <string name="card_profile">Profile</string>
+    <string name="card_dark_mode">Light / Dark</string>
+    <string name="profile_title">Profile</string>
+    <string name="profile_role">Student account</string>
+    <string name="btn_logout">Logout</string>
+
+    <!-- Validation / messages -->
+    <string name="err_required">This field is required</string>
+    <string name="err_invalid_email">Enter a valid email address</string>
+    <string name="err_short_password">Password must be at least 6 characters</string>
+    <string name="err_password_mismatch">Passwords do not match</string>
+    <string name="err_credits">Credits must be a number from 1 to 6</string>
+    <string name="msg_login_failed">Invalid username or password</string>
+    <string name="msg_registered">Registration successful. Please login.</string>
+    <string name="msg_email_exists">This email is already registered</string>
+    <string name="msg_email_not_found">No account found with this email</string>
+    <string name="msg_recovery_sent">Recovery link sent (simulated)</string>
+    <string name="msg_password_changed">Password changed. Please login.</string>
+    <string name="msg_logged_out">You have been logged out</string>
+
+    <!-- Assignment 3: drawer, tabs, menus -->
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+    <string name="tab_courses">Courses</string>
+    <string name="tab_students">Students</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_students">Students</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_about">About</string>
+    <string name="nav_logout">Logout</string>
+    <string name="action_add_course">Add course</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_toggle_theme">Toggle dark mode</string>
+    <string name="action_about">About</string>
+    <string name="action_logout">Logout</string>
+    <string name="ctx_edit">Edit</string>
+    <string name="ctx_delete">Delete</string>
+    <string name="popup_details">View details</string>
+    <string name="popup_share">Share</string>
+    <string name="popup_duplicate">Duplicate</string>
+    <string name="student_view">View</string>
+    <string name="student_remove">Remove from list</string>
+    <string name="dialog_add_course">Add course</string>
+    <string name="dialog_edit_course">Edit course</string>
+    <string name="hint_course_title">Course title</string>
+    <string name="hint_instructor">Instructor</string>
+    <string name="hint_credits">Credit hours (1-6)</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="msg_saved">Course saved</string>
+    <string name="msg_deleted">Course deleted</string>
+    <string name="msg_duplicated">Course duplicated</string>
+    <string name="confirm_delete">Delete \"%1$s\"?</string>
+    <string name="empty_courses">No courses yet. Use + to add one.</string>
+    <string name="credits_format">%1$d credit hours</string>
+    <string name="by_instructor">By %1$s</string>
+    <string name="about_message">CampusHub v1.0\nAssignment 2 + Assignment 3\nJava + XML, SQLite, Adapters, Menus, Tabs and Navigation Drawer.</string>
+
+    <string-array name="students">
+        <item>Ahmed Raza</item>
+        <item>Ayesha Siddiqui</item>
+        <item>Bilal Hussain</item>
+        <item>Fatima Noor</item>
+        <item>Hamza Tariq</item>
+        <item>Hira Javed</item>
+        <item>Imran Sheikh</item>
+        <item>Maryam Aslam</item>
+        <item>Noman Qureshi</item>
+        <item>Sana Iqbal</item>
+        <item>Talha Mehmood</item>
+        <item>Zainab Butt</item>
+    </string-array>
+</resources>
